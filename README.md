@@ -1,8 +1,8 @@
 ### Hi, I'm Carl 👋
 
-IT student from **Cebu City, Philippines** 🇵🇭. I build **AI workflow automations**: bots that read forms, emails and sheets, let AI sort and summarise them, and send the important parts where people will actually see them.
+3rd-year student from **Cebu City, Philippines** 🇵🇭. I build **AI workflow automations**: bots that read forms, emails and sheets, let AI sort and summarise them, and send the important parts where people will actually see them.
 
-**Open to freelance automation work and internships.** 📧 [dignoscarlito123@gmail.com](mailto:dignoscarlito123@gmail.com) · 🌐 [Portfolio](https://portfolio-ecru-rho-mnz7aqwbrg.vercel.app/)
+**Open to freelance automation work and junior developer roles.** 📧 [dignoscarlito123@gmail.com](mailto:dignoscarlito123@gmail.com) · 🌐 [Portfolio](https://portfolio-ecru-rho-mnz7aqwbrg.vercel.app/)
 
 ---
 
